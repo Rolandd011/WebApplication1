@@ -43,6 +43,7 @@ namespace WebApplication1.Controllers
             return Ok(statisztika);
         }
 
+
         [HttpGet("intenzitas")]
         public async Task<IActionResult> GetIntenzitasStatisztika()
         {
